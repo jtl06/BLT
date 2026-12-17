@@ -26,18 +26,18 @@ TEMT6000 Phototransistor Module             |  BLT Hardware
 | 60hz, 60fps, Vsync On, Reflex On   | 100 | 74.951 | 74.572 | 4.871   | 66.426 | 82.621 |
 | 60hz, 64fps Vsync Off, Reflex Off | 100 | 31.338  | 31.316  | 6.524   | 18.439 | 45.391 |
 | 60hz, 64fps Vsync Off, Reflex On  | 100 | 27.529  | 27.335  | 6.268 | 6.569 | 40.024 |
-| 240hz, 240fps, Vsync On, Reflex Off    | 100 | 13.261 | 13.839 | 2.507   | 9.621 | 19.396 |
-| 240hz, 240fps, Vsync On, Reflex On   | 100 | 13.359 | 13.898 | 2.521   | 4.972 | 20.301 |
-| 240hz, 240fps Vsync Off, Reflex Off | 100 | 10.304  | 10.457  | 1.900   | 5.338 | 15.056 |
-| 240hz, 240fps Vsync Off, Reflex On  | 100 | 10.599  | 10.479  | 1.967 | 6.098 | 16.648 |
+| 240hz, 240fps, Vsync On, Reflex Off    | 100 | 13.261 | 13.839 | 2.520   | 9.621 | 19.396 |
+| 240hz, 240fps, Vsync On, Reflex On   | 100 | 13.939 | 13.899 | 2.534   | 4.972 | 20.301 |
+| 240hz, 240fps Vsync Off, Reflex Off | 100 | 10.305  | 10.458  | 1.911   | 5.338 | 15.086 |
+| 240hz, 240fps Vsync Off, Reflex On  | 100 | 10.599  | 10.479  | 1.977 | 6.098 | 14.648 |
 
 Tested in Counter-Strike 2, times in ms. Low settings. See docs for raw data. Note: CS2 implements a minimum framerate cap of 64fps when not using vsync.
 
 ### Reflex, with higher GPU Load (to maximize impact of render pipeline load)
 |Settings|n|Median|Mean|Std Dev|Min|Max|
 |------------------------------|-----|--------|--------|---------|-------|--------|
-|240hz, uncapped (~220fps), Vsync Off, Reflex Off|100|17.723|17.586|2.213|5.388|22.063|
-|240hz, uncapped (~220fps),  Vsync Off, Reflex On|100|14.364|14.361|1.862|8.834|18.980|
+|240hz, uncapped (~220fps), Vsync Off, Reflex Off|100|17.712|17.444|2.623|3.332|22.063|
+|240hz, uncapped (~220fps),  Vsync Off, Reflex On|100|14.325|14.247|2.179|2.912|18.980|
 
 High settings test, with greater GPU load, Reflex has a larger, more measurable improvement.  
 
@@ -48,7 +48,7 @@ High settings test, with greater GPU load, Reflex has a larger, more measurable 
 | VXE MAD R, 250hz   | 25 | 21.855 | 21.915 | 1.775   | 18.865 | 25.430 |
 | VXE MAD R, 500hz | 25 | 21.030  | 21.324  | 1.726   | 17.996 | 24.752 |
 | VXE MAD R, 1000hz  | 25 | 20.561 | 20.346 | 1.506 | 17.291 | 22.533 |
-| VXE MAD R, 2000hz   | 25 | 20.566 | 20.729 | 1.588   | 17.852 | 23.397 |
+| VXE MAD R, 2000hz   | 25 | 20.556 | 20.730 | 1.588   | 17.852 | 23.397 |
 | VXE MAD R, 4000hz   | 25 | 20.518 | 20.561 | 1.100   | 19.012 | 23.409 |
 | VXE MAD R, 8000hz| 25 | 19.558  | 20.029  | 1.572   | 17.983 | 23.513 |
 | Razer Viper Pro V2, 4000hz  | 25 | 20.146  | 20.056  | 1.386 | 17.637 | 23.038 |
